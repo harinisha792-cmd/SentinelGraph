@@ -1,0 +1,6 @@
+{
+  "name": "SentinelGraph SOC — AI Threat Analysis Agent",
+  "description": "AI-powered cybersecurity threat analysis platform combining Random Forest ML detection, RAG threat intelligence, and LangGraph multi-agent investigation with Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
